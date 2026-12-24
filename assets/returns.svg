@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 266" width="960" height="266" role="img" aria-labelledby="title">
+  <title id="title">Mean returns by stock and test window, grouped by the sign of the buy-and-hold return</title>
+  <rect width="960" height="266" rx="14" fill="#f4f7fb"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#1c3149">
+    <text x="26" y="32" font-size="18" font-weight="700">Mean return (%)</text>
+    <rect x="537" y="19" width="14" height="14" rx="3" fill="#0b837c"/><text x="558" y="32" font-size="17">GA-TA-ESN</text>
+    <rect x="680" y="19" width="14" height="14" rx="3" fill="#4876bc"/><text x="701" y="32" font-size="17">XGBoost</text>
+    <rect x="823" y="19" width="14" height="14" rx="3" fill="#76869c"/><text x="844" y="32" font-size="17">Buy &amp; Hold</text>
+    <path d="M24 49H936 M327 62V248 M633 62V248" stroke="#d5dfeb"/>
+    <g text-anchor="middle" font-size="17">
+      <text x="174" y="70" font-weight="700">All periods  (n = 50)</text>
+      <path d="M37 189h274" stroke="#9daec2"/>
+      <rect x="62" y="171.05" width="50" height="17.95" fill="#0b837c"/>
+      <text x="87" y="163" font-weight="700" fill="#006960">6.53</text>
+      <rect x="149" y="175.5" width="50" height="13.5" fill="#4876bc"/>
+      <text x="174" y="168" font-weight="700" fill="#335c9d">4.91</text>
+      <rect x="236" y="135.58" width="50" height="53.42" fill="#76869c"/>
+      <text x="261" y="128" font-weight="700" fill="#475972">19.42</text>
+      <text x="480" y="70" font-weight="700">Buy &amp; Hold &lt; 0  (n = 14)</text>
+      <path d="M343 189h274" stroke="#9daec2"/>
+      <rect x="368" y="187.71" width="50" height="1.29" fill="#0b837c"/>
+      <text x="393" y="180" font-weight="700" fill="#006960">0.47</text>
+      <rect x="455" y="189" width="50" height="5.9" fill="#4876bc"/>
+      <text x="480" y="215" font-weight="700" fill="#335c9d">-2.15</text>
+      <rect x="542" y="189" width="50" height="35.09" fill="#76869c"/>
+      <text x="567" y="244" font-weight="700" fill="#475972">-12.76</text>
+      <text x="786" y="70" font-weight="700">Buy &amp; Hold &gt; 0  (n = 36)</text>
+      <path d="M649 189h274" stroke="#9daec2"/>
+      <rect x="674" y="164.57" width="50" height="24.43" fill="#0b837c"/>
+      <text x="699" y="157" font-weight="700" fill="#006960">8.88</text>
+      <rect x="761" y="167.95" width="50" height="21.05" fill="#4876bc"/>
+      <text x="786" y="160" font-weight="700" fill="#335c9d">7.66</text>
+      <rect x="848" y="101.16" width="50" height="87.84" fill="#76869c"/>
+      <text x="873" y="93" font-weight="700" fill="#475972">31.94</text>
+    </g>
+  </g>
+</svg>
